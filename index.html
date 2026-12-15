@@ -13,39 +13,62 @@
 </head>
 <body>
 <div class="shell">
-  <header>
-    <div class="brand"><div class="orb">A</div><div><h1>ATLAS</h1><small>DARK INTELLIGENCE</small></div></div>
-    <button id="clearBtn" class="iconbtn" aria-label="Beszélgetés törlése">↺</button>
-  </header>
-  <div class="status"><span class="pulse"></span> HELYI MÓD <span class="sep">•</span> MEMÓRIA AKTÍV</div>
-  <nav class="modes">
-    <button class="mode active" data-mode="DARK">DARK</button>
-    <button class="mode" data-mode="STRATEGIST">STRATEGIST</button>
-    <button class="mode" data-mode="GHOST">GHOST</button>
-  </nav>
-  <main id="chat" class="chat">
-    <div class="welcome">
-      <div class="bigorb">A</div>
-      <h2>Rendszer online.</h2>
-      <p>ATLAS felület inicializálva. Válassz üzemmódot, majd írj egy üzenetet.</p>
-      <div class="chips">
-        <button class="chip">Elemezd ezt a helyzetet</button>
-        <button class="chip">Segíts tervet készíteni</button>
-        <button class="chip">Magyarázz el egy témát</button>
-      </div>
-    </div>
-  </main>
-  <section class="studio">
-    <button class="studio-card" id="imageBtn"><span>▧</span><b>KÉPSTÚDIÓ</b><small>Ötlet és prompt készítése</small></button>
-    <button class="studio-card" id="videoBtn"><span>▶</span><b>VIDEÓSTÚDIÓ</b><small>Jelenet- és storyboardterv</small></button>
-  </section>
-  <form id="composer" class="composer">
-    <textarea id="input" rows="1" placeholder="Üzenet az ATLAS-nak..." autocomplete="off"></textarea>
-    <button type="submit" class="send" aria-label="Küldés">➤</button>
-  </form>
-  <footer>ATLAS • A beszélgetések ezen az eszközön tárolódnak</footer>
+<header>
+<div class="brand">
+<div class="orb">A</div>
+<div><h1>ATLAS</h1><small>DARK INTELLIGENCE</small></div>
 </div>
-<div id="modal" class="modal hidden"><div class="modalbox"><button id="closeModal" class="close">×</button><h3 id="modalTitle"></h3><p id="modalText"></p><textarea id="modalPrompt" rows="5"></textarea><button id="copyPrompt" class="primary">PROMPT MÁSOLÁSA</button></div></div>
+<button id="clearBtn" class="iconbtn">↺</button>
+</header>
+
+<div class="status">
+<span class="pulse"></span> ATLAS ONLINE • BRAIN LOADED
+</div>
+
+<nav class="modes">
+<button class="mode active" data-mode="DARK">DARK</button>
+<button class="mode" data-mode="STRATEGIST">STRATEGIST</button>
+<button class="mode" data-mode="GHOST">GHOST</button>
+</nav>
+
+<main id="chat" class="chat">
+<div class="welcome">
+<div class="bigorb">A</div>
+<h2>Rendszer online.</h2>
+<p>ATLAS inicializálva.</p>
+</div>
+</main>
+
+<section class="studio">
+<button class="studio-card" id="imageBtn">
+<span>▧</span><b>KÉPSTÚDIÓ</b>
+<small>Ötlet és prompt készítése</small>
+</button>
+<button class="studio-card" id="videoBtn">
+<span>▶</span><b>VIDEÓSTÚDIÓ</b>
+<small>Jelenettervezés</small>
+</button>
+</section>
+
+<form id="composer" class="composer">
+<textarea id="input" rows="1" placeholder="Üzenet az ATLAS-nak..."></textarea>
+<button type="submit" class="send">➤</button>
+</form>
+
+<footer>ATLAS • BRAIN SYSTEM</footer>
+</div>
+
+<div id="modal" class="modal hidden">
+<div class="modalbox">
+<button id="closeModal" class="close">×</button>
+<h3 id="modalTitle"></h3>
+<p id="modalText"></p>
+<textarea id="modalPrompt" rows="5"></textarea>
+<button id="copyPrompt" class="primary">PROMPT MÁSOLÁSA</button>
+</div>
+</div>
+
+<script src="brain.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
